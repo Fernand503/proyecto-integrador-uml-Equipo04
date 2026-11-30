@@ -1,7 +1,5 @@
 # Sistema Integral de Gestión de Atención Universitaria
 
-> **Versión de respaldo, pendiente de revisión y aprobación del equipo.** Los campos entre corchetes faltan.
-
 Proyecto integrador de análisis y diseño con UML para la materia Lenguaje Unificado de Modelado (AYDS-I). Grupo: **Equipo 04**. Docente: **Juan José Santos Escobar**.
 
 ## Descripción y objetivo
@@ -29,8 +27,8 @@ Las solicitudes estudiantiles llegan por varios canales, se registran a mano y e
 | Responsable de Calidad, Integración y Documentación | José Fernando Díaz del Cid |
 
 ## Herramientas
-- StarUML 5, requerida por las instrucciones ([Pendiente: confirmar versión exacta]).
-- MySQL 8.0.16 o superior (script pendiente de ejecutar).
+- StarUML 5, requerida por las instrucciones.
+- MySQL 8.0.16 o superior.
 - Procesador de textos y presentaciones; GitHub.
 
 ## Índice
@@ -63,7 +61,5 @@ Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, 
 ## Video
 No incluido en esta entrega.
 
-## Scrum y conclusiones
+## Scrum
 El trabajo se organiza en cinco sprints: requisitos, comportamiento, estructura, persistencia e integración, y validación. La distribución documentada es una propuesta; ver [Scrum](04-scrum/README.md).
-
-**Conclusiones del equipo:** [Pendiente: escribirlas después de la revisión y la retrospectiva]
