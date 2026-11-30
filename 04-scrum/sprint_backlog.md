@@ -43,7 +43,7 @@ Distribución según los sprints sugeridos en las instrucciones. Los responsable
 
 | Ítem | Tarea | Responsable según rol | Fecha inicio / fin | Estado |
 |---|---|---|---|---|
-| PB-08 | Validar coherencia y calidad | José Fernando Díaz del Cid | [Pendiente] | Revisión de archivos hecha; falta verificar en StarUML y registrar las comprobaciones del script |
+| PB-08 | Validar coherencia y calidad | José Fernando Díaz del Cid | [Pendiente] | Revisión de archivos y prueba del script hechas; falta verificar en StarUML |
 | PB-09 | Publicar repositorio y README | José Fernando Díaz del Cid | [Pendiente] | Repositorio creado; revisión del equipo pendiente |
 | PB-10 | Video de 2:00 | — | [Pendiente] | No se realizará, según un integrante (29-11) |
 | PB-11 | Preparar presentación y defensa | [Pendiente] | [Pendiente] | Presentación preparada; ensayo pendiente |
