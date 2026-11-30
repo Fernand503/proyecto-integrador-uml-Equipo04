@@ -2,7 +2,7 @@
 
 > **Versión de respaldo, pendiente de revisión y aprobación del equipo.** Los campos entre corchetes faltan.
 
-Proyecto integrador de análisis y diseño con UML para la materia Lenguaje Unificado de Modelado (AYDS-I). Grupo: **Equipo 04**.
+Proyecto integrador de análisis y diseño con UML para la materia Lenguaje Unificado de Modelado (AYDS-I). Grupo: **Equipo 04**. Docente: **Juan José Santos Escobar**.
 
 ## Descripción y objetivo
 Las solicitudes estudiantiles llegan por varios canales, se registran a mano y es difícil saber quién responde, evitar cruces de citas y generar reportes. El objetivo es analizar y diseñar un sistema que centralice las solicitudes, asigne responsables, administre citas, permita consultar estados, conserve el historial y genere información para decidir. No incluye implementación.

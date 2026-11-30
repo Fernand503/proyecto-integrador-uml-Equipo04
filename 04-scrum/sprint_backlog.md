@@ -8,7 +8,7 @@ Distribución según los sprints sugeridos en las instrucciones. Los responsable
 
 | Ítem | Tarea | Responsable según rol | Fecha inicio / fin | Estado |
 |---|---|---|---|---|
-| PB-01 | Definir problema, objetivos, alcance, actores y requisitos | Anthony Enrique Alvarenga Rivas | [Pendiente] | Redactado en respaldo; por aprobar |
+| PB-01 | Definir problema, objetivos, alcance, actores y requisitos | Anthony Enrique Alvarenga Rivas | [Pendiente] | Documento del equipo alineado con el modelo; por aprobar |
 | PB-02 | Modelar casos de uso | [Pendiente] | [Pendiente] | Elaborado en respaldo; por aprobar |
 
 ## Sprint 2: Comportamiento

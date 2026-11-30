@@ -8,7 +8,7 @@
 - [ ] Exportar cada diagrama desde StarUML y reemplazar las vistas previas.
 - [ ] Ejecutar el script en MySQL 8.0.16 o superior. La prueba en SQLite no cubre sintaxis MySQL ni la restricción CHECK de bloques de 30 minutos.
 - [ ] Aprobar o corregir las propuestas P-01 a P-09 y las reglas RN-08 a RN-14.
-- [ ] Completar el docente y la autoría de la fuente del curso.
+- [ ] Confirmar si las instrucciones del curso indican autor, para completar la referencia.
 - [ ] Asignar el rol de Scrum Master y Coordinador, que figura sin asignar.
 - [ ] Definir los parámetros que administra el Administrador (mencionados en las instrucciones sin detalle): sin requisito, clase ni tabla.
 - [ ] Definir el catálogo de categorías.

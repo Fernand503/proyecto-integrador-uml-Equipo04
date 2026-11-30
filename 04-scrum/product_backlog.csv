@@ -1,5 +1,5 @@
 ﻿ID,Entregable,Requisitos,Prioridad,Sprint,Evidencia,Estado al 29-11-2026
-PB-01,"Definir problema, objetivos, alcance, actores y requisitos",RF-01 a RF-20; RNF-01 a RNF-08,Alta,1,01-analisis (respaldo),Redactado en respaldo; por aprobar
+PB-01,"Definir problema, objetivos, alcance, actores y requisitos",RF-01 a RF-20; RNF-01 a RNF-08,Alta,1,01-analisis,Documento del equipo alineado con el modelo; por aprobar
 PB-02,Modelar casos de uso,RF-01 a RF-20,Alta,1,Diagrama 01 (respaldo),Elaborado en respaldo; por aprobar
 PB-03,"Modelar actividad, secuencia, comunicación y estados","RF-03, RF-05, RF-06 y otros",Alta,2,Archivo del equipo del 29-11 y diagramas 02-05,Versión del equipo corregida en respaldo; por aprobar
 PB-04,Modelar clases y paquetes,Todos,Alta,3,Archivos del equipo del 28-11 y diagramas 06-07,Versión del equipo corregida en respaldo; por aprobar
