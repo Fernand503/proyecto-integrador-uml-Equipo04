@@ -1,0 +1,21 @@
+﻿Requisito,Caso de uso,Reglas,Diagramas de comportamiento,Clases,Componentes,Tablas,Criterio
+RF-01,CU-01,"RN-01, RN-07",Casos de uso,"Estudiante, Usuario, Administrador","API_Backend, BaseDatos","usuario, estudiante",CA-01
+RF-02,CU-02,"RN-01, RN-07",Casos de uso,Estudiante,"API_Backend, BaseDatos","usuario, estudiante",CA-02
+RF-03,CU-03,"RN-02, RN-05","Casos de uso, Actividad, Estados","Estudiante, Solicitud, Historial","Frontend_Web, API_Backend, BaseDatos","solicitud, historial",CA-03
+RF-04,CU-04,RN-02,"Casos de uso, Actividad",Solicitud,"Frontend_Web, API_Backend",solicitud,CA-04
+RF-05,CU-05,"RN-03, RN-05, RN-09","Casos de uso, Actividad, Comunicación, Estados","GestorSolicitudes, Coordinador, PersonalAtencion, Solicitud, Historial","API_Backend, BaseDatos","solicitud, personal_atencion, historial",CA-05
+RF-06,CU-06,"RN-03, RN-04, RN-13","Casos de uso, Actividad, Secuencia, Estados","GestorCitas, AgendaPersonal, Cita, Solicitud","API_Backend, BaseDatos","cita, solicitud, historial",CA-06
+RF-07,CU-07,"RN-04, RN-13","Casos de uso, Estados","GestorCitas, AgendaPersonal, Cita","API_Backend, BaseDatos","cita, historial",CA-07
+RF-08,CU-08,"RN-05, RN-13","Casos de uso, Estados","GestorCitas, Cita, Solicitud","API_Backend, BaseDatos","cita, solicitud, historial",CA-08
+RF-09,CU-09,"RN-03, RN-07, RN-08","Casos de uso, Estados",Solicitud,"Frontend_Web, API_Backend, BaseDatos",solicitud,CA-09
+RF-10,CU-09,"RN-05, RN-06",Casos de uso,"Historial, Solicitud","API_Backend, BaseDatos",historial,CA-10
+RF-11,CU-10,"RN-03, RN-05","Casos de uso, Actividad","Solicitud, PersonalAtencion, Historial","API_Backend, BaseDatos","solicitud, historial",CA-11
+RF-12,CU-11,"RN-05, RN-06, RN-10","Casos de uso, Actividad, Estados","Solicitud, Historial","API_Backend, BaseDatos","solicitud, historial",CA-12
+RF-13,CU-12,"RN-06, RN-11","Casos de uso, Estados","Coordinador, Solicitud, Historial","API_Backend, BaseDatos","solicitud, historial",CA-13
+RF-14,CU-13,"RN-07, RN-12",Casos de uso,"Administrador, Usuario, Rol","API_Backend, Servicio_Autenticacion, BaseDatos","usuario, rol, estudiante, personal_atencion, coordinador, administrador",CA-14
+RF-15,CU-14,"RN-07, RN-12",Casos de uso,"Administrador, Rol, Permiso","API_Backend, Servicio_Autenticacion, BaseDatos","rol, permiso, rol_permiso",CA-15
+RF-16,CU-15,RN-14,"Casos de uso, Actividad, Secuencia, Comunicación","Notificacion, ServicioNotificaciones","API_Backend, Servicio_Correo",notificacion,CA-16
+RF-17,CU-16,RN-07,Casos de uso,"Coordinador, GeneradorReportes, Solicitud","API_Backend, BaseDatos","solicitud, historial",CA-17
+RF-18,CU-16,RN-07,Casos de uso,"GeneradorReportes, PersonalAtencion, Cita","API_Backend, BaseDatos","solicitud, cita, personal_atencion",CA-18
+RF-19,CU-17,"RN-07, RN-12",Casos de uso,"Usuario, Rol, Permiso","Servicio_Autenticacion, API_Backend","usuario, rol, rol_permiso",CA-19
+RF-20,CU-18,"RN-03, RN-07",Casos de uso,"Estudiante, Cita, Solicitud","Frontend_Web, API_Backend, BaseDatos","cita, solicitud",CA-20

@@ -1,0 +1,28 @@
+# Seguimiento: avances, impedimentos y acuerdos
+
+## Avances
+Ver [incrementos.md](incrementos.md), sección de evidencia recibida.
+
+## Impedimentos
+| Fecha | Impedimento | Acción | Responsable | Estado |
+|---|---|---|---|---|
+| 29-11-2026 | Según un integrante, faltaban documentos y entregables obligatorios por terminar. | Preparar versión de respaldo para revisión. | [Pendiente] | Por confirmar con el equipo |
+| 29-11-2026 | El rol de Scrum Master y Coordinador figura sin asignar. | Asignarlo o combinar responsabilidades, como permiten las instrucciones. | [Pendiente] | Abierto |
+
+## Acuerdos
+| Fecha | Acuerdo | Participantes |
+|---|---|---|
+| [Pendiente] |  |  |
+
+## Decisiones que necesitan acuerdo
+| Código | Propuesta | Aprobada (sí/no) |
+|---|---|---|
+| P-01 | Estados de la solicitud: Registrada → Asignada → Cita programada → En atención → Cerrada; reapertura hacia Asignada. |  |
+| P-02 | Cada usuario tiene un rol; un permiso puede pertenecer a varios roles. |  |
+| P-03 | La operación reabrir() pertenece a Solicitud y la ejecuta el Coordinador. |  |
+| P-04 | El Administrador registra estudiantes; Personal de atención y Coordinador los consultan. |  |
+| P-05 | Citas en bloques fijos de 30 minutos; la cancelada libera el bloque. |  |
+| P-06 | Valores meta de los requisitos no funcionales (3 s, 100 usuarios, 99 %, 5 min, 4 h). |  |
+| P-07 | Alcance fuera del sistema (lista de la sección de alcance). |  |
+| P-08 | Clases de control añadidas (GestorSolicitudes, GestorCitas, AgendaPersonal, ServicioNotificaciones) y atributos resultado, fechaCierre; historial con usuario. |  |
+| P-09 | Artefactos servicio-autenticacion.jar y servicio-correo.jar desplegados en ambos servidores. |  |

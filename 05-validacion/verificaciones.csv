@@ -1,0 +1,30 @@
+﻿Grupo,Verificación,Resultado,Detalle
+Modelo,El archivo .mdj es JSON válido,Cumple,2826 elementos
+Modelo,Todas las referencias apuntan a un elemento existente,Cumple,7666 referencias
+Modelo,El padre declarado coincide con la contención,Cumple,
+Modelo,Existen los nueve tipos de diagrama obligatorios y el modelo de datos,Cumple,
+Estados,Las transiciones del modelo coinciden con la tabla de referencia,Cumple,10 transiciones
+Estados,Un solo estado inicial,Cumple,
+Estados,Todos los estados son alcanzables y tienen salida,Cumple,
+Actividad,Cada nodo tiene las entradas y salidas correctas,Cumple,
+Actividad,Toda salida de una decisión tiene condición,Cumple,
+Interacciones,Los mensajes de llamada corresponden a operaciones del modelo de clases,Cumple,18 mensajes
+Interacciones,Cada operación pertenece a la clase receptora,Cumple,
+Trazabilidad,"Cada requisito tiene criterio y apunta a casos de uso, reglas, clases, componentes y tablas existentes",Cumple,20 requisitos
+Trazabilidad,Cada regla de negocio está trazada a un requisito,Cumple,
+Trazabilidad,Cada caso de uso está trazado a un requisito,Cumple,
+Trazabilidad,Cada tabla está trazada a un requisito,Cumple,
+Datos,Cada atributo de clase persistente tiene columna,Cumple,
+Datos,Las columnas del modelo ERD coinciden con el diccionario,Cumple,
+Arquitectura,El diagrama de paquetes no tiene ciclos,Cumple,
+Arquitectura,Las dependencias entre clases respetan la dirección de los paquetes,Cumple,
+SQL (SQLite),Se crean las tablas y se insertan los datos ficticios,Cumple,
+SQL (SQLite),Sin violaciones de claves foráneas,Cumple,
+SQL (SQLite),Rechaza dos citas vigentes del mismo responsable y bloque,Cumple,
+SQL (SQLite),Una cita cancelada libera el bloque,Cumple,
+SQL (SQLite),Rechaza carné repetido,Cumple,
+SQL (SQLite),Rechaza solicitud de un estudiante inexistente,Cumple,
+SQL (SQLite),Rechaza solicitud sin categoría,Cumple,
+SQL (SQLite),Rechaza un estado no definido,Cumple,
+SQL (SQLite),Impide borrar una solicitud con historial,Cumple,
+SQL (SQLite),Rechaza asignar dos veces el mismo permiso,Cumple,
