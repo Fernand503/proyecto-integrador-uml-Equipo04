@@ -1,53 +1,52 @@
 ﻿Tabla,Campo,Tipo,Restricciones,Descripción
 rol,id_rol,INT,PK; autoincremental,Identificador del rol.
-rol,nombre_rol,VARCHAR(50),obligatorio; único,Nombre del rol.
+rol,nombre_rol,NVARCHAR(50),obligatorio; único,Nombre del rol.
 permiso,id_permiso,INT,PK; autoincremental,Identificador del permiso.
-permiso,descripcion,VARCHAR(150),obligatorio; único,Función autorizada.
+permiso,descripcion,NVARCHAR(150),obligatorio; único,Función autorizada.
 rol_permiso,id_rol,INT,PK; FK → rol.id_rol,Rol que recibe el permiso.
 rol_permiso,id_permiso,INT,PK; FK → permiso.id_permiso,Permiso concedido.
 usuario,id_usuario,INT,PK; autoincremental,Identificador del usuario.
 usuario,id_rol,INT,FK → rol.id_rol; obligatorio,Rol del usuario.
-usuario,nombre,VARCHAR(100),obligatorio,Nombre completo.
-usuario,correo,VARCHAR(100),obligatorio; único,Correo de acceso y avisos.
-usuario,contrasena,VARCHAR(255),obligatorio,Resumen criptográfico de la contraseña.
-usuario,tipo_usuario,"ENUM('ESTUDIANTE','PERSONAL','COORDINADOR','ADMINISTRADOR')",obligatorio,Subtipo del usuario.
+usuario,nombre,NVARCHAR(100),obligatorio,Nombre completo.
+usuario,correo,NVARCHAR(100),obligatorio; único,Correo de acceso y avisos.
+usuario,contrasena,NVARCHAR(255),obligatorio,Resumen criptográfico de la contraseña.
+usuario,tipo_usuario,NVARCHAR(30),"obligatorio; valores permitidos: 'ESTUDIANTE', 'PERSONAL', 'COORDINADOR', 'ADMINISTRADOR'",Subtipo del usuario.
 estudiante,id_usuario,INT,PK; FK → usuario.id_usuario,Usuario que es estudiante.
-estudiante,carnet,VARCHAR(20),obligatorio; único,Identificación académica única.
-estudiante,carrera,VARCHAR(100),obligatorio,Carrera inscrita.
-estudiante,ciclo,VARCHAR(20),obligatorio,Ciclo académico.
+estudiante,carnet,NVARCHAR(20),obligatorio; único,Identificación académica única.
+estudiante,carrera,NVARCHAR(100),obligatorio,Carrera inscrita.
+estudiante,ciclo,NVARCHAR(20),obligatorio,Ciclo académico.
 personal_atencion,id_usuario,INT,PK; FK → usuario.id_usuario,Usuario del personal.
-personal_atencion,codigo_empleado,VARCHAR(20),obligatorio; único,Código institucional.
-personal_atencion,especialidad,VARCHAR(100),obligatorio,Tipo de trámites que atiende.
-personal_atencion,turno,VARCHAR(30),obligatorio,Jornada asignada.
+personal_atencion,codigo_empleado,NVARCHAR(20),obligatorio; único,Código institucional.
+personal_atencion,especialidad,NVARCHAR(100),obligatorio,Tipo de trámites que atiende.
+personal_atencion,turno,NVARCHAR(30),obligatorio,Jornada asignada.
 coordinador,id_usuario,INT,PK; FK → usuario.id_usuario,Usuario coordinador.
-coordinador,area_asignada,VARCHAR(100),obligatorio,Unidad supervisada.
-coordinador,telefono_ext,VARCHAR(15),admite nulo,Extensión telefónica.
+coordinador,area_asignada,NVARCHAR(100),obligatorio,Unidad supervisada.
+coordinador,telefono_ext,NVARCHAR(15),admite nulo,Extensión telefónica.
 administrador,id_usuario,INT,PK; FK → usuario.id_usuario,Usuario administrador.
-administrador,nivel_acceso,VARCHAR(30),obligatorio,Nivel de administración.
+administrador,nivel_acceso,NVARCHAR(30),obligatorio,Nivel de administración.
 solicitud,id_solicitud,INT,PK; autoincremental,Identificador de la solicitud.
 solicitud,id_estudiante,INT,FK → estudiante.id_usuario; obligatorio,Estudiante solicitante.
 solicitud,id_personal,INT,FK → personal_atencion.id_usuario; admite nulo,Responsable; vacío mientras está Registrada.
 solicitud,fecha_registro,DATE,obligatorio,Fecha de registro.
-solicitud,descripcion,TEXT,obligatorio,Detalle de la solicitud.
-solicitud,categoria,VARCHAR(50),obligatorio,Clasificación del trámite.
-solicitud,estado,"ENUM('Registrada','Asignada','Cita programada','En atención','Cerrada')",obligatorio; por defecto 'Registrada',Estado actual.
-solicitud,resultado,TEXT,admite nulo,Resultado de la atención.
-solicitud,fecha_cierre,DATETIME,admite nulo,Fecha del cierre vigente.
+solicitud,descripcion,NVARCHAR(MAX),obligatorio,Detalle de la solicitud.
+solicitud,categoria,NVARCHAR(50),obligatorio,Clasificación del trámite.
+solicitud,estado,NVARCHAR(30),"obligatorio; por defecto 'Registrada'; valores permitidos: 'Registrada', 'Asignada', 'Cita programada', 'En atención', 'Cerrada'",Estado actual.
+solicitud,resultado,NVARCHAR(MAX),admite nulo,Resultado de la atención.
+solicitud,fecha_cierre,DATETIME2(0),admite nulo,Fecha del cierre vigente.
 cita,id_cita,INT,PK; autoincremental,Identificador de la cita.
 cita,id_solicitud,INT,FK → solicitud.id_solicitud; obligatorio,Solicitud atendida.
 cita,id_personal,INT,FK → personal_atencion.id_usuario; obligatorio,Responsable de la cita.
-cita,fecha_hora,DATETIME,obligatorio,Inicio del bloque de 30 minutos.
-cita,modalidad,"ENUM('Presencial','Virtual')",obligatorio,Forma de atención.
-cita,estado,"ENUM('Programada','Reprogramada','Cancelada','Realizada')",obligatorio; por defecto 'Programada',Estado de la cita.
-cita,horario_activo,DATETIME,calculado,Columna calculada: vacía si la cita está cancelada.
+cita,fecha_hora,DATETIME2(0),obligatorio,Inicio del bloque de 30 minutos.
+cita,modalidad,NVARCHAR(30),"obligatorio; valores permitidos: 'Presencial', 'Virtual'",Forma de atención.
+cita,estado,NVARCHAR(30),"obligatorio; por defecto 'Programada'; valores permitidos: 'Programada', 'Reprogramada', 'Cancelada', 'Realizada'",Estado de la cita.
 historial,id_historial,INT,PK; autoincremental,Identificador del movimiento.
 historial,id_solicitud,INT,FK → solicitud.id_solicitud; obligatorio,Solicitud afectada.
 historial,id_usuario,INT,FK → usuario.id_usuario; obligatorio,Usuario que realizó la acción.
-historial,fecha,DATETIME,obligatorio; por defecto CURRENT_TIMESTAMP,Momento de la acción.
-historial,accion_realizada,VARCHAR(100),obligatorio,Acción registrada.
-historial,observaciones,TEXT,admite nulo,Notas o motivo.
+historial,fecha,DATETIME2(0),obligatorio; por defecto SYSDATETIME(),Momento de la acción.
+historial,accion_realizada,NVARCHAR(100),obligatorio,Acción registrada.
+historial,observaciones,NVARCHAR(MAX),admite nulo,Notas o motivo.
 notificacion,id_notificacion,INT,PK; autoincremental,Identificador del aviso.
 notificacion,id_usuario,INT,FK → usuario.id_usuario; obligatorio,Destinatario.
-notificacion,mensaje,TEXT,obligatorio,Contenido del aviso.
-notificacion,fecha_envio,DATETIME,admite nulo,Vacía mientras el envío está pendiente.
-notificacion,leida,BOOLEAN,obligatorio; por defecto FALSE,Indica si fue leído.
+notificacion,mensaje,NVARCHAR(MAX),obligatorio,Contenido del aviso.
+notificacion,fecha_envio,DATETIME2(0),admite nulo,Vacía mientras el envío está pendiente.
+notificacion,leida,BIT,obligatorio; por defecto 0,Indica si fue leído.

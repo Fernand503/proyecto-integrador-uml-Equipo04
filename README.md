@@ -28,7 +28,7 @@ Las solicitudes estudiantiles llegan por varios canales, se registran a mano y e
 
 ## Herramientas
 - StarUML 5, requerida por las instrucciones.
-- MySQL 8.0.16 o superior.
+- Microsoft SQL Server 2016 o superior.
 - Procesador de textos y presentaciones; GitHub.
 
 ## Índice
@@ -43,7 +43,7 @@ Las solicitudes estudiantiles llegan por varios canales, se registran a mano y e
 Instalar StarUML, elegir **File → Open** y seleccionar `02-modelo-uml/atencion-universitaria.mdj`. Los diagramas aparecen en Model Explorer.
 
 ## Modelo de datos
-Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, `coordinador`, `administrador`); `rol`, `permiso` y `rol_permiso`; `solicitud`, `cita`, `historial` y `notificacion`. Una restricción única impide dos citas vigentes del mismo responsable en el mismo bloque. Detalle en [persistencia](03-persistencia/README.md).
+Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, `coordinador`, `administrador`); `rol`, `permiso` y `rol_permiso`; `solicitud`, `cita`, `historial` y `notificacion`. Un índice único filtrado impide dos citas vigentes del mismo responsable en el mismo bloque. Detalle en [persistencia](03-persistencia/README.md).
 
 ## Propuestas por aprobar
 | Código | Propuesta |
@@ -61,5 +61,7 @@ Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, 
 ## Video
 No incluido en esta entrega.
 
-## Scrum
+## Scrum y conclusiones
 El trabajo se organiza en cinco sprints: requisitos, comportamiento, estructura, persistencia e integración, y validación. La distribución documentada es una propuesta; ver [Scrum](04-scrum/README.md).
+
+**Conclusiones:** El diseño centraliza la atención desde el registro de la solicitud hasta su cierre o reapertura y relaciona los requisitos funcionales con casos de uso, reglas, clases y tablas. Los roles, el historial y la restricción única de citas responden a los problemas de permisos, seguimiento y cruces de horario. La implementación y las pruebas quedan fuera del alcance.
