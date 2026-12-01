@@ -1,6 +1,6 @@
 ﻿Grupo,Verificación,Resultado,Detalle
-Modelo,El archivo .mdj es JSON válido,Cumple,2826 elementos
-Modelo,Todas las referencias apuntan a un elemento existente,Cumple,7666 referencias
+Modelo,El archivo .mdj es JSON válido,Cumple,2874 elementos
+Modelo,Todas las referencias apuntan a un elemento existente,Cumple,7752 referencias
 Modelo,El padre declarado coincide con la contención,Cumple,
 Modelo,Existen los nueve tipos de diagrama obligatorios y el modelo de datos,Cumple,
 Estados,Las transiciones del modelo coinciden con la tabla de referencia,Cumple,10 transiciones
