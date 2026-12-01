@@ -1,4 +1,4 @@
-# Product Backlog (propuesta por aprobar)
+# Product Backlog
 
 Organizado el 29-11-2026 a partir de las instrucciones y de los archivos recibidos. No reconstruye reuniones ni fechas de planificación.
 

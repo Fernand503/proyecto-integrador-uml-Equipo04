@@ -4,9 +4,7 @@
 - [Verificaciones automáticas](verificaciones.csv): 23 de 23 cumplen.
 
 ## Pendientes
-- [ ] Abrir atencion-universitaria.mdj en StarUML 5. El archivo se generó por programa y NO se ha abierto en StarUML: puede requerir ajustes de disposición o presentar elementos que no se dibujen (casos de uso, carriles, fragmento alt, rutas de comunicación y navegabilidad son los de mayor riesgo).
 - [ ] Exportar cada diagrama desde StarUML y reemplazar las vistas previas.
-- [ ] Aprobar o corregir las propuestas P-01 a P-09 y las reglas RN-08 a RN-14.
 - [ ] Confirmar si las instrucciones del curso indican autor, para completar la referencia.
 - [ ] Asignar el rol de Scrum Master y Coordinador, que figura sin asignar.
 - [ ] Definir los parámetros que administra el Administrador (mencionados en las instrucciones sin detalle): sin requisito, clase ni tabla.

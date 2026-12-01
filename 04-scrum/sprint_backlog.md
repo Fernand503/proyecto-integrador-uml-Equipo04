@@ -1,4 +1,4 @@
-# Sprint Backlogs (propuesta por aprobar)
+# Sprint Backlogs
 
 Distribución según los sprints sugeridos en las instrucciones. Los responsables se proponen según el rol asignado a cada integrante y no acreditan quién elaboró cada archivo. Las tareas sin rol definido, las fechas y las estimaciones deben salir del equipo.
 

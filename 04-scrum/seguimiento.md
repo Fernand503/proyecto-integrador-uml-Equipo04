@@ -14,15 +14,15 @@ Ver [incrementos.md](incrementos.md), sección de evidencia recibida.
 |---|---|---|
 | [Pendiente] |  |  |
 
-## Decisiones que necesitan acuerdo
+## Decisiones aprobadas
 | Código | Propuesta | Aprobada (sí/no) |
 |---|---|---|
-| P-01 | Estados de la solicitud: Registrada → Asignada → Cita programada → En atención → Cerrada; reapertura hacia Asignada. |  |
-| P-02 | Cada usuario tiene un rol; un permiso puede pertenecer a varios roles. |  |
-| P-03 | La operación reabrir() pertenece a Solicitud y la ejecuta el Coordinador. |  |
-| P-04 | El Administrador registra estudiantes; Personal de atención y Coordinador los consultan. |  |
-| P-05 | Citas en bloques fijos de 30 minutos; la cancelada libera el bloque. |  |
-| P-06 | Valores meta de los requisitos no funcionales (3 s, 100 usuarios, 99 %, 5 min, 4 h). |  |
-| P-07 | Alcance fuera del sistema (lista de la sección de alcance). |  |
-| P-08 | Clases de control añadidas (GestorSolicitudes, GestorCitas, AgendaPersonal, ServicioNotificaciones) y atributos resultado, fechaCierre; historial con usuario. |  |
-| P-09 | Artefactos servicio-autenticacion.jar y servicio-correo.jar desplegados en ambos servidores. |  |
+| P-01 | Estados de la solicitud: Registrada → Asignada → Cita programada → En atención → Cerrada; reapertura hacia Asignada. | Sí |
+| P-02 | Cada usuario tiene un rol; un permiso puede pertenecer a varios roles. | Sí |
+| P-03 | La operación reabrir() pertenece a Solicitud y la ejecuta el Coordinador. | Sí |
+| P-04 | El Administrador registra estudiantes; Personal de atención y Coordinador los consultan. | Sí |
+| P-05 | Citas en bloques fijos de 30 minutos; la cancelada libera el bloque. | Sí |
+| P-06 | Valores meta de los requisitos no funcionales (3 s, 100 usuarios, 99 %, 5 min, 4 h). | Sí |
+| P-07 | Alcance fuera del sistema (lista de la sección de alcance). | Sí |
+| P-08 | Clases de control añadidas (GestorSolicitudes, GestorCitas, AgendaPersonal, ServicioNotificaciones) y atributos resultado, fechaCierre; historial con usuario. | Sí |
+| P-09 | Artefactos servicio-autenticacion.jar y servicio-correo.jar desplegados en ambos servidores. | Sí |

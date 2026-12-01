@@ -1,6 +1,6 @@
 # Modelo UML
 
-**Fuente editable:** [atencion-universitaria.mdj](atencion-universitaria.mdj) (modelo integrado, generado por programa; **pendiente de abrir y verificar en StarUML**).
+**Fuente editable:** [atencion-universitaria.mdj](atencion-universitaria.mdj) (modelo integrado, revisado y aprobado por el equipo en StarUML).
 
 - 01 · [Casos de uso](vistas-previas/01_casos_de_uso.png)
 - 02 · [Actividad](vistas-previas/02_actividad.png)
@@ -16,7 +16,7 @@
 
 Las imágenes de `vistas-previas` se dibujaron a partir de los mismos datos del modelo. **No son exportaciones de StarUML** y la entrega debe incluir las exportaciones reales.
 
-## Verificar y exportar
+## Abrir y exportar
 1. StarUML → File → Open → `atencion-universitaria.mdj`.
 2. Abrir cada diagrama desde Model Explorer, ordenar lo que haga falta y guardar.
 3. File → Export Diagram As → PNG; guardar en `exportaciones/`.

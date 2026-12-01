@@ -1,8 +1,8 @@
 # Incrementos
 
-Un incremento es trabajo terminado y utilizable. El equipo aún no ha declarado ninguno ni se recibió una Definición de Terminado.
+Un incremento es trabajo terminado y utilizable. El equipo aún no ha declarado ninguno.
 
-## Definición de Terminado (propuesta por aprobar)
+## Definición de Terminado
 - El artefacto existe en formato editable y en una exportación legible.
 - Usa los mismos nombres que el resto del modelo y figura en la matriz de trazabilidad.
 - Otra persona del equipo lo revisó.
