@@ -4,15 +4,13 @@
 Ver [incrementos.md](incrementos.md), sección de evidencia recibida.
 
 ## Impedimentos
-| Fecha | Impedimento | Acción | Responsable | Estado |
+| Fecha | Impedimento | Acción registrada | Responsable | Estado registrado |
 |---|---|---|---|---|
-| 29-11-2026 | Según un integrante, faltaban documentos y entregables obligatorios por terminar. | Elaborar los entregables faltantes para revisión. | [Pendiente] | Por confirmar con el equipo |
-| 29-11-2026 | El rol de Scrum Master y Coordinador figura sin asignar. | Asignarlo o combinar responsabilidades, como permiten las instrucciones. | [Pendiente] | Abierto |
+| 29-11-2026 | Según un integrante, faltaban documentos y entregables obligatorios por terminar. | Se indicó la necesidad de elaborar los entregables faltantes para revisión. | No identificado en los archivos disponibles | Sin confirmación documentada |
+| 29-11-2026 | El rol de Scrum Master y Coordinador figura sin asignación en la documentación. | La documentación contempla asignar el rol o combinar responsabilidades, según las instrucciones. | No identificado en los archivos disponibles | Sin confirmación documentada |
 
 ## Acuerdos
-| Fecha | Acuerdo | Participantes |
-|---|---|---|
-| [Pendiente] |  |  |
+En los archivos disponibles no se registran acuerdos adicionales con fecha y participantes.
 
 ## Decisiones aprobadas
 | Código | Propuesta | Aprobada (sí/no) |

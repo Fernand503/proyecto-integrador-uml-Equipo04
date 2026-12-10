@@ -23,7 +23,7 @@ Las solicitudes estudiantiles llegan por varios canales, se registran a mano y e
 | Analista de Sistemas y Requisitos | Anthony Enrique Alvarenga Rivas |
 | Analista de Procesos e Interacciones | Carlos Daniel Rivas Garcia |
 | Diseñador de Datos y Persistencia | Diego Enrique Vásquez Saracay |
-| Scrum Master y Coordinador | Sin asignar |
+| Scrum Master y Coordinador | No consignado en la documentación disponible |
 | Responsable de Calidad, Integración y Documentación | José Fernando Díaz del Cid |
 
 ## Herramientas
@@ -32,18 +32,18 @@ Las solicitudes estudiantiles llegan por varios canales, se registran a mano y e
 - Procesador de textos y presentaciones; GitHub.
 
 ## Índice
-1. [Análisis](01-analisis/README.md)
-2. [Modelo UML](02-modelo-uml/README.md)
-3. [Persistencia](03-persistencia/README.md)
-4. [Scrum](04-scrum/README.md)
+1. [Análisis](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/01-analisis/README.md)
+2. [Modelo UML](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/02-modelo-uml/README.md)
+3. [Persistencia](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/03-persistencia/README.md)
+4. [Scrum](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/04-scrum/README.md)
 5. [Validación](05-validacion/README.md)
-6. [Presentación](07-presentacion/README.md)
+6. [Presentación](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/07-presentacion/README.md)
 
 ## Cómo abrir el modelo
-Instalar StarUML, elegir **File → Open** y seleccionar `02-modelo-uml/atencion-universitaria.mdj`. Los diagramas aparecen en Model Explorer.
+Instalar StarUML, elegir **File → Open** y seleccionar `../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/02-modelo-uml/atencion-universitaria.mdj`. Los diagramas aparecen en Model Explorer.
 
 ## Modelo de datos
-Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, `coordinador`, `administrador`); `rol`, `permiso` y `rol_permiso`; `solicitud`, `cita`, `historial` y `notificacion`. Un índice único filtrado impide dos citas vigentes del mismo responsable en el mismo bloque. Detalle en [persistencia](03-persistencia/README.md).
+Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, `coordinador`, `administrador`); `rol`, `permiso` y `rol_permiso`; `solicitud`, `cita`, `historial` y `notificacion`. Un índice único filtrado impide dos citas vigentes del mismo responsable en el mismo bloque. Detalle en [persistencia](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/03-persistencia/README.md).
 
 ## Propuestas aprobadas por el equipo
 | Código | Propuesta |
@@ -62,6 +62,6 @@ Doce tablas: `usuario` con cuatro subclases (`estudiante`, `personal_atencion`, 
 No incluido en esta entrega.
 
 ## Scrum y conclusiones
-El trabajo se organiza en cinco sprints: requisitos, comportamiento, estructura, persistencia e integración, y validación. La distribución de tareas está en [Scrum](04-scrum/README.md).
+El trabajo se organiza en cinco sprints: requisitos, comportamiento, estructura, persistencia e integración, y validación. La distribución de tareas está en [Scrum](../proyecto-integrador-uml-Equipo04-revisado/proyecto-integrador-uml-Equipo04-main/04-scrum/README.md).
 
 **Conclusiones:** El diseño centraliza la atención desde el registro de la solicitud hasta su cierre o reapertura y relaciona los requisitos funcionales con casos de uso, reglas, clases y tablas. Los roles, el historial y la restricción única de citas responden a los problemas de permisos, seguimiento y cruces de horario. La implementación y las pruebas quedan fuera del alcance.
